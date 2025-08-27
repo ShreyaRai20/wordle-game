@@ -1,0 +1,50 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.line{
+  background: #000;
+  border: 1px solid wheat;
+  display: flex;
+  flex-direction: row;
+}
+
+.tile{
+  height: 30px;
+  width: 30px;
+  /* background: #000; */
+  border: 1px solid wheat;
+  display: flex;
+  flex-direction: row;
+  text-transform: uppercase;
+}
+
+.correct{
+  background-color: green;
+}
+
+.incorrect{
+  background-color: grey;
+}
+
+
+.close{
+  background-color: orange;
+}
+
+
+
+.box{
+  height: 100px;
+  width: 100px;
+  color:pink;
+}
+
+.inner-box{
+  height: 50px;
+  width: 50px;
+  /* color:pink; */
+}
